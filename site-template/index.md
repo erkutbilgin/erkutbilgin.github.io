@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/erkutbilgin) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/erkutbilgin) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · erkbilgin13@gmail.com
 
 ---
 
@@ -51,5 +51,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
+I do not think i have a favourite lab. This class was fun i did have fun. I think i learned what i needed to learn from this class.
 
 *Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
