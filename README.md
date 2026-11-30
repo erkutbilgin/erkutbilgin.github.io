@@ -1,1 +1,0 @@
-# erkutbilgin.github.io
